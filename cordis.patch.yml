@@ -1,0 +1,5 @@
+# dsh-sidebar-manager bundle patch
+# Adds the host plugin (settings bridge) and its client plugin (sidebar UI).
+- insert:
+    - id: sidebar-manager
+      name: dsh-sidebar-manager

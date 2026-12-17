@@ -1,0 +1,52 @@
+{
+  "name": "dsh-sidebar-manager",
+  "version": "0.1.0",
+  "description": "Manage DSH left sidebar entries: keep the ones you use on the sidebar and move the rest into More, with persistent settings.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/",
+    "assets/",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "sidebar",
+    "sidebar-manager"
+  ],
+  "author": "Yaki-Blake",
+  "license": "MIT",
+  "icon": "assets/icon-180.png",
+  "homepage": "https://github.com/Yaki-Blake/dsh-sidebar-manager#readme",
+  "bugs": {
+    "url": "https://github.com/Yaki-Blake/dsh-sidebar-manager/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yaki-Blake/dsh-sidebar-manager.git"
+  },
+  "engines": {
+    "node": ">=18",
+    "dsh": ">=0.2.1-0 <0.3.0 || ^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    },
+    "engines": {
+      "dsh": ">=0.2.1-0 <0.3.0 || ^0.3.0-rc.2"
+    }
+  }
+}
