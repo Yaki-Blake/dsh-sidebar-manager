@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSH Sidebar Manager",
+    "description": "Manage DSH left and right sidebar entries in one place: show, hide and reorder tools with local persistence.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSH侧边栏管理",
+    "description": "同时管理 DSH 左侧栏与右侧栏入口：开关显隐、拖动排序，设置保存在本机并即时生效。",
+    "detail": "docs/DETAIL.md"
+  }
+}

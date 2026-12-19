@@ -1,5 +1,5 @@
-# dsh-sidebar-manager bundle patch
-# Adds the host plugin (settings bridge) and its client plugin (sidebar UI).
+# DSH侧边栏管理 bundle patch
+# Host half: persists left/right sidebar settings. Client half: sidebar UI and plugin settings.
 - insert:
     - id: sidebar-manager
-      name: dsh-sidebar-manager
+      name: 'dsh-sidebar-manager'
